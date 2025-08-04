@@ -163,5 +163,3 @@ WHERE job_name = 'GATHER_STATS_JOB';
 | Antes de análises de desempenho       | Em ambientes com planos SQL estáveis  |
 
 ---
-
-Se quiser, posso ajudar a montar scripts específicos para coletar estatísticas no seu ambiente ou explicar detalhes sobre histogramas, coleta incremental e muito mais! Quer?
